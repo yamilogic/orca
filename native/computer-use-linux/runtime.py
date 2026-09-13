@@ -30,6 +30,8 @@ except (ImportError, ValueError):
     GdkPixbuf = None
 from gi.repository import Atspi
 
+import utils.transport
+import utils.session
 MAX_NODES = 1200
 MAX_DEPTH = 64
 TEXT_LIMIT = 500
